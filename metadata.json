@@ -1,0 +1,6 @@
+{
+  "name": "ClutcherGPU",
+  "description": "Python-Based GPU Orchestration, Hardware Monitoring & Workload Scheduling Platform. Monitor Hardware. Schedule Workloads. Optimize Resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

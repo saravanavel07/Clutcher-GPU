@@ -1,0 +1,11 @@
+{
+  "name": "High-Throughput Dense Matrix Multiplication",
+  "workload_type": "matrix_multiplication",
+  "priority": 8,
+  "requested_cpu": 2.0,
+  "requested_ram_mb": 1024.0,
+  "requires_gpu": false,
+  "estimated_vram_mb": 0.0,
+  "timeout_sec": 120,
+  "description": "Educational floating-point dense matrix dot-product benchmark to evaluate host mathematical throughput and cache hierarchy efficiency."
+}
