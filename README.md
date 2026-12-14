@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="assets/clutchergpu-motion.svg" alt="Animated ClutcherGPU hardware and workload orchestration illustration" width="760" />
+  <img src="assets/clutchergpu-logo.svg" alt="Original ClutcherGPU GPU logo" width="210" />
+
+  <br/>
+
+  <img src="assets/clutchergpu-motion.svg" alt="Animated ClutcherGPU hardware and workload orchestration illustration" width="900" />
 
   # ClutcherGPU
 
@@ -44,15 +48,52 @@ ClutcherGPU is designed for **single-node** development, inspection, and workloa
 
 ## Technology stack
 
-| Area | Technologies used |
-| --- | --- |
-| Web UI | React 19, TypeScript, Vite, Tailwind CSS, Lucide React, Motion |
-| Local web server | Node.js, Express, `tsx` |
-| Hardware and workload engine | Python 3.10+, `psutil`, NVIDIA NVML (`nvidia-ml-py`) with `nvidia-smi` fallback |
-| Python dashboard and visualization | Streamlit, Plotly, pandas |
-| Persistence | SQLite |
-| Testing | pytest, TypeScript compiler checks |
-| Optional SDK dependency | Google GenAI SDK (`@google/genai`) |
+<div align="center">
+
+  <table>
+    <tr>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=python" width="68" alt="Python"/><br/><sub><b>Python</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=react" width="68" alt="React"/><br/><sub><b>React</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=ts" width="68" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=vite" width="68" alt="Vite"/><br/><sub><b>Vite</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=nodejs" width="68" alt="Node.js"/><br/><sub><b>Node.js</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=express" width="68" alt="Express"/><br/><sub><b>Express</b></sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=sqlite" width="68" alt="SQLite"/><br/><sub><b>SQLite</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=tailwind" width="68" alt="Tailwind CSS"/><br/><sub><b>Tailwind</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=streamlit" width="68" alt="Streamlit"/><br/><sub><b>Streamlit</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=nvidia" width="68" alt="NVIDIA"/><br/><sub><b>NVML</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=github" width="68" alt="GitHub"/><br/><sub><b>GitHub</b></sub>
+      </td>
+      <td align="center" width="112">
+        <img src="https://skillicons.dev/icons?i=bash" width="68" alt="Shell"/><br/><sub><b>Shell</b></sub>
+      </td>
+    </tr>
+  </table>
+
+</div>
 
 ## Get started
 

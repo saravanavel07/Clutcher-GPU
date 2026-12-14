@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" role="img" aria-labelledby="title desc">
+  <title id="title">ClutcherGPU logo</title>
+  <desc id="desc">Original green and blue GPU chip logo for ClutcherGPU</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B4FF83"/>
+      <stop offset=".48" stop-color="#8BFF45"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="core" cx=".5" cy=".45" r=".62">
+      <stop offset="0" stop-color="#172B42"/>
+      <stop offset=".72" stop-color="#0C1424"/>
+      <stop offset="1" stop-color="#080D1A"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="140" cy="140" r="132" fill="#080D1A" stroke="#1D2F4B" stroke-width="3"/>
+  <circle cx="140" cy="140" r="118" fill="none" stroke="url(#frame)" stroke-width="2" stroke-dasharray="8 12" opacity=".72">
+    <animateTransform attributeName="transform" type="rotate" from="0 140 140" to="360 140 140" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <g stroke="url(#frame)" stroke-width="7" stroke-linecap="round" filter="url(#glow)">
+    <path d="M62 77V62h15M203 62h15v15M218 203v15h-15M77 218H62v-15"/>
+  </g>
+  <rect x="66" y="66" width="148" height="148" rx="34" fill="url(#core)" stroke="url(#frame)" stroke-width="5"/>
+  <rect x="91" y="91" width="98" height="98" rx="22" fill="#080D1A" stroke="#38BDF8" stroke-width="3"/>
+  <path d="M105 141a35 35 0 1 1 58 26" fill="none" stroke="#8BFF45" stroke-width="16" stroke-linecap="round">
+    <animate attributeName="opacity" values=".62;1;.62" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M163 167l-8 8 17 0 0-17z" fill="#38BDF8"/>
+  <circle cx="140" cy="140" r="9" fill="#EDF4FC" filter="url(#glow)">
+    <animate attributeName="r" values="7;11;7" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="#8BFF45">
+    <circle cx="140" cy="52" r="3"><animate attributeName="cy" values="52;44;52" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="228" cy="140" r="3"><animate attributeName="cx" values="228;236;228" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="228" r="3"><animate attributeName="cy" values="228;236;228" dur="2.4s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
